@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naveen Kumar | Digital Marketer</title>
+<meta name="claude:search" content="A single-page portfolio for an entry-level digital marketer. It shows skills, tools and five clearly labelled self-initiated marketing projects covering Google Ads, Meta Ads, SEO, Instagram and email. Styled like a modern marketing-freelancer portfolio template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ee;--surface:#fff;--ink:#14201a;--muted:#5c675f;--line:#dcd9cf;--accent:#c6f432;--accent-ink:#14201a;--deep:#14201a;--deep-ink:#f6f4ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1511;--surface:#16201a;--ink:#eef0e8;--muted:#9aa89f;--line:#26332b;--deep:#c6f432;--deep-ink:#14201a}}
+:root[data-theme="dark"]{--bg:#0e1511;--surface:#16201a;--ink:#eef0e8;--muted:#9aa89f;--line:#26332b;--deep:#c6f432;--deep-ink:#14201a}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:20px}
+.logo{font-family:Fraunces,serif;font-size:20px;margin:0!important}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:600;text-decoration:none;font-size:15px;border:1px solid var(--ink);color:var(--ink);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+section{padding:84px 0}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.hero{padding:96px 0 70px}
+.hero h1{font-size:clamp(40px,7vw,84px);max-width:900px}
+.hero h1 em{font-style:normal;background:var(--accent);color:var(--accent-ink);padding:0 .15em;border-radius:8px}
+.hero p{max-width:560px;color:var(--muted);font-size:18px;margin:26px 0 32px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:48px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:7px 15px;font-size:13px}
+h2{font-size:clamp(30px,4.5vw,48px);margin-bottom:34px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:22px;margin-bottom:14px}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.about{display:grid;gap:36px;grid-template-columns:1.3fr 1fr}
+.about p{color:var(--muted);font-size:17px;margin:0 0 16px}
+.note{border-left:4px solid var(--accent);background:var(--surface);padding:18px 20px;border-radius:0 14px 14px 0;font-size:14px;color:var(--muted)}
+.proj{cursor:pointer;display:flex;flex-direction:column;gap:12px;text-align:left;font:inherit;color:inherit;transition:transform .25s,border-color .25s}
+.proj:hover{transform:translateY(-4px);border-color:var(--ink)}
+.proj .n{font-family:Fraunces,serif;font-size:40px;color:var(--muted)}
+.tag{align-self:flex-start;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);padding:4px 10px;border-radius:99px;font-weight:600}
+.proj p{margin:0;color:var(--muted);font-size:15px}
+.more{font-weight:600;font-size:14px;margin-top:auto}
+.tools{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;gap:14px;align-items:center}
+.tool b{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--deep);color:var(--deep-ink);font-size:14px;flex:none}
+.tool span{display:block;font-size:12px;color:var(--muted)}
+.cta{background:var(--deep);color:var(--deep-ink);border-radius:28px;padding:56px 32px;text-align:center}
+.cta p{max-width:520px;margin:18px auto 28px;opacity:.8}
+.cta .btn{border-color:var(--deep-ink);color:var(--deep-ink);margin:4px}
+.cta .btn.p{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.ct{margin-top:28px;line-height:2.1;font-size:15px}.ct b{font-weight:600;user-select:all}.cp{margin-left:8px;font:inherit;font-size:12px;padding:3px 12px;border-radius:99px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13px;text-align:center}
+dialog{border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);width:min(780px,94vw);max-height:90vh;padding:0}
+dialog::backdrop{background:rgba(10,15,12,.6)}
+.dh{position:sticky;top:0;background:var(--bg);padding:20px 26px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dh h3{font-size:26px}
+.x{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;width:38px;height:38px;cursor:pointer;font-size:18px;flex:none}
+.db{padding:8px 26px 28px}
+.db h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:22px 0 6px}
+.db p{margin:0;white-space:pre-line}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav a.h{display:none}section{padding:60px 0}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><a class="logo" href="#top" id="logo"></a><div><a class="h" href="#about">About</a><a class="h" href="#skills">Skills</a><a class="h" href="#work">Work</a><a class="h" href="#tools">Tools</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="eyebrow" id="hTitle"></div>
+<h1 id="hHead"></h1>
+<p id="hIntro"></p>
+<div class="row"><a class="btn p" href="#work">View My Work</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="chips" id="chips"></div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow">About</div><h2>Trained in the fundamentals. Building proof through practice.</h2>
+<div class="about"><div id="aboutText"></div>
+<div class="note" id="honest"></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow">Skills and expertise</div><h2>What I can do</h2>
+<div class="grid" id="skillGrid"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="eyebrow">Selected work</div><h2>Five self-initiated projects</h2>
+<p style="color:var(--muted);max-width:620px;margin:-14px 0 30px">Every project below is a practice exercise on a fictional or hypothetical business. No real budgets, clients or results are involved. KPIs are targets I would track, not outcomes I achieved.</p>
+<div class="grid" id="projGrid"></div>
+</div></section>
+
+<section id="tools"><div class="wrap">
+<div class="eyebrow">Tools</div><h2>Platforms I have learned</h2>
+<div class="tools" id="toolGrid"></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<div class="eyebrow">Certifications</div><h2>Learning and credentials</h2>
+<div class="grid" id="certGrid"></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="cta">
+<h2 style="margin-bottom:0">Let’s talk about your next marketing hire.</h2>
+<p>I am looking for an entry-level digital marketing role where I can research, plan, execute and keep learning from real campaign data.</p>
+<a class="btn p" id="cEmail" href="#" target="_blank" rel="noopener">Email Me</a><a class="btn" id="cLi" href="#" target="_blank" rel="noopener">LinkedIn</a>
+<div class="ct"><div>Email: <b id="tEmail"></b> <button class="cp" id="cpBtn" type="button">Copy</button></div><div>Phone: <b id="tPh"></b></div></div>
+</div></div></section>
+
+<footer>© <span id="yr"></span> <span id="fName"></span>. All projects are self-initiated practice work.</footer>
+
+<dialog id="dlg"><div class="dh"><h3 id="dT"></h3><button class="x" id="dX" aria-label="Close">✕</button></div><div class="db" id="dB"></div></dialog>
+
+<script>
+/* =========================================================
+   EDIT THIS BLOCK ONLY. Everything on the page is built from it.
+   Replace every [PLACEHOLDER] with your real information.
+   ========================================================= */
+const SITE = {
+  name: "Naveen Kumar",
+  title: "Digital Marketer",
+  headline: "Strategy first. <em>Clicks</em> second.",
+  intro: "Entry-level digital marketer trained in Google Ads, Meta Ads, SEO and social media. I plan campaigns from research to reporting, and I am ready to apply that to real briefs.",
+  chips: ["Google Ads", "Meta Ads", "SEO", "Social Media", "Email Marketing"],
+  about: [
+    "I recently completed a structured digital marketing course covering paid advertising, search marketing, social media and content. I learned to start every plan with an audience, a goal and a way to measure it.",
+    "To show how I think, I built five self-initiated projects: a Google Ads plan, a Meta Ads plan, an SEO strategy, an Instagram plan and an email sequence. Each one covers research, strategy, creative samples and the KPIs I would track.",
+    "I am methodical, I test before I assume, and I want to learn from live campaign data."
+  ],
+  honest: "Transparency note: I have not yet managed client accounts or live ad budgets. My projects are simulations, and I label them that way so you can judge my process rather than invented numbers.",
+  email: "nav.marketing20@gmail.com",
+  linkedin: "https://www.linkedin.com/in/naveen-kumar-55a16a401/",
+  phone: "6381506580"   // set to "" to hide the Call button
+};
+
+const SKILLS = [
+  {t:"Paid Advertising", l:["Google Ads","Meta Ads","Campaign planning","Audience targeting","Ad copywriting"]},
+  {t:"Search Marketing", l:["SEO and on-page SEO","SEM","Keyword research","Competitor analysis"]},
+  {t:"Social Media Marketing", l:["SMO and SMM","Content planning","Social media creatives","Instagram marketing"]},
+  {t:"Content and Other", l:["Email marketing","Content marketing","WordPress","Google Business Profile","Canva"]}
+];
+
+const TOOLS = [
+  ["GA","Google Analytics 4","Learning level: foundational"],
+  ["GS","Google Search Console","Learning level: foundational"],
+  ["GA","Google Ads","Course-level knowledge"],
+  ["MA","Meta Ads Manager","Course-level knowledge"],
+  ["KP","Google Keyword Planner","Used for project research"],
+  ["Cv","Canva","Used for creatives"],
+  ["WP","WordPress","Course-level knowledge"],
+  ["GB","Google Business Profile","Course-level knowledge"]
+];
+
+const CERTS = [
+  {t:"[Your Digital Marketing Course Name]", s:"[Institute name] · [Month Year]", link:""},
+  {t:"Google Analytics 4 certification", s:"Planned. Add after you earn it.", link:""},
+  {t:"Google Ads Search certification", s:"Planned. Add after you earn it.", link:""}
+];
+
+/* Each project: fields shown in the popup, in this order. Add or remove projects freely. */
+const F = ["Project overview","Business background","Problem or opportunity","Target audience","Research and analysis","Strategy","Execution and creative samples","Tools used","Expected KPIs (targets, not results)","Key learnings"];
+const PROJECTS = [
+ {n:"Google Ads Campaign Strategy", biz:"BrightSmile Dental (fictional local clinic)", sum:"A Search campaign plan to bring in teeth-whitening and implant enquiries.", d:[
+  "A simulated Google Ads Search plan for a fictional dental clinic. No live ads were run.",
+  "A single-location clinic with a strong referral base but little paid visibility.",
+  "Patients searching for “dentist near me” and treatment terms choose competitors who show up first.",
+  "Adults 25–55 within about 8 km, searching with urgency or a treatment in mind. Secondary: parents booking family check-ups.",
+  "Keyword Planner research split into intent groups: emergency, cosmetic, implants and general check-up. Reviewed competitor ad copy to find gaps such as no mention of pricing transparency.",
+  "Four ad groups by treatment. Phrase and exact match, a shared negative list (jobs, free, DIY), location targeting and a weekday-morning bid emphasis.\nBudget plan (hypothetical): ₹500/day split 40% implants, 30% whitening, 20% emergency, 10% general. Start on Maximize Clicks, move to Target CPA once about 30 conversions exist.",
+  "Sample ad.\nHeadlines: Teeth Whitening, Done Safely | Book a Free Consultation | Gentle Dentists Near You\nDescription: Transparent pricing and same-week appointments. Book online in 2 minutes.\nTracking needed: call-click and form-submit conversions in Google Ads, linked to GA4.",
+  "Google Ads, Keyword Planner, GA4 (planned setup), Canva, Google Sheets.",
+  "CTR, conversion rate, cost per lead, Quality Score, impression share, lead-to-booking rate.",
+  "Intent grouping matters more than keyword volume, and negative keywords protect budget before a single click is bought."]},
+ {n:"Meta Ads Campaign Strategy", biz:"Stride Studio (fictional D2C activewear brand)", sum:"A conversion-focused Facebook and Instagram plan for a new product drop.", d:[
+  "A simulated Meta Ads funnel for the launch of a new running-leggings range. No live ads were run.",
+  "An online-only brand with a small social following and a strong product-photo library.",
+  "Low awareness: the product is good but few people in the target group have seen it.",
+  "Women 22–35 in metro cities who run, gym or do yoga and follow fitness and fashion creators.",
+  "Reviewed competitor ads in the Meta Ad Library to note hooks, formats and offers. Built three audience buckets: interests, lookalikes of past buyers and website visitors.",
+  "Objective: Sales (Purchases). Three ad sets: cold interest, cold lookalike, warm retargeting. Test 3 creatives per ad set; reallocate budget after enough data, not after a single day.",
+  "Primary text: Leggings that stay put through every rep. Squat-proof, sweat-friendly, made for Indian summers.\nHeadline: New Drop: Move Freely | CTA: Shop Now.\nCreatives: a 15-second Reels video, a carousel of fabric details and a static offer image (designed in Canva).",
+  "Meta Ads Manager, Meta Ad Library, Canva, Meta Pixel (planned setup).",
+  "CTR, CPC, CPM, add-to-cart rate, cost per purchase, ROAS, frequency.",
+  "Creative is the biggest lever on Meta, and each funnel stage needs a different message."]},
+ {n:"SEO Strategy and Website Optimization", biz:"Ember & Bean (fictional specialty coffee roaster)", sum:"Keyword, competitor and on-page plan for a small e-commerce site.", d:[
+  "A simulated SEO audit and 3-month plan for a fictional online coffee roaster.",
+  "A small roaster selling beans online, relying mostly on social media for traffic.",
+  "Almost no organic traffic from searches such as “buy coffee beans online” or “best beans for filter coffee”.",
+  "Home brewers who are curious about quality and want to buy fresh beans online.",
+  "Keyword Planner research grouped into transactional, informational and local terms. Compared three competitor sites for page structure, content depth and title patterns.",
+  "Map one primary keyword to each page. Fix titles and meta descriptions, add internal links, improve image alt text and build a blog cluster around brewing guides.",
+  "Sample title: Buy Fresh Roasted Coffee Beans Online | Ember & Bean (under 60 characters).\nSample meta: Small-batch beans roasted to order and shipped within 48 hours. Shop single origins and blends.\nTechnical to-do: page speed, mobile layout, XML sitemap, product schema, canonical tags.\nContent ideas: How to choose beans for a French press; Single origin vs blend.",
+  "Google Keyword Planner, Google Search Console (planned), GA4, WordPress, a spreadsheet for tracking.",
+  "Impressions, average position, organic clicks, CTR, indexed pages, organic conversions.",
+  "SEO is a system of research, structure and patience, and the keyword-to-page map is the backbone."]},
+ {n:"Social Media Marketing", biz:"Glowleaf (fictional skincare brand)", sum:"An Instagram strategy with a 7-day content calendar and carousel samples.", d:[
+  "A simulated Instagram plan for a fictional skincare brand. No account was grown or run.",
+  "A new brand with plant-based products and a clean, minimal look.",
+  "Followers do not yet trust the brand, and posts are not tied to a clear content pattern.",
+  "Women and men 18–30 who want simple, affordable skincare routines.",
+  "Studied three competing brand accounts to see which formats get comments and saves. Defined four content pillars: education, routines, proof and community.",
+  "Post 4 times a week plus daily Stories. Reels for reach, carousels for saves, Stories for conversation. Review insights weekly and double down on what is saved and shared.",
+  "7-day calendar: Mon Myth-busting carousel · Tue Routine Reel · Wed Poll Story · Thu Ingredient explainer · Fri Customer question answered · Sat Behind-the-scenes · Sun Weekly recap.\nSample caption: Is your moisturiser doing too much? Swipe to see what your skin actually needs. Save this for later.\nHashtags: #skincareroutine #simpleskincare #cleanbeauty (a mix of broad and niche tags).",
+  "Instagram, Canva, a content planner spreadsheet, Instagram Insights (planned).",
+  "Reach, engagement rate, saves, shares, profile visits, follower growth, link clicks.",
+  "Saves and shares matter more than likes, and a repeatable content pillar system makes planning faster."]},
+ {n:"Email Marketing Campaign", biz:"PageTurn (fictional online bookstore)", sum:"A welcome email, a promo email and a 4-step automation sequence.", d:[
+  "A simulated email programme for a fictional online bookstore.",
+  "A small store with a growing newsletter list but no automated emails.",
+  "New subscribers get nothing after signing up, so interest fades before the first purchase.",
+  "Readers 20–40 who buy books online and value recommendations over discounts.",
+  "Mapped the subscriber journey from sign-up to first order and noted where interest drops. Reviewed welcome emails of several online stores for structure and tone.",
+  "Objective: convert new subscribers into first-time buyers. Welcome email sets expectations and offers a small incentive. A promo email drives a time-limited sale.",
+  "Subject lines: Your first read is on us | 3 books our readers can’t put down | Last day: free shipping inside.\nWelcome email: warm greeting, one clear CTA (Pick your first book), a short list of bestsellers.\nAutomation: Day 0 welcome → Day 2 bestsellers → Day 5 social proof → Day 8 reminder with a small offer. Add an abandoned-cart email.",
+  "A free email platform such as Mailchimp or Brevo, Canva, Google Sheets.",
+  "Open rate, click rate, conversion rate, unsubscribe rate, revenue per email.",
+  "One email should have one goal and one button, and automation pays off most at the very start of the subscriber relationship."]}
+];
+/* ===================== END OF EDITABLE BLOCK ===================== */
+
+const $=id=>document.getElementById(id);
+$("logo").textContent=SITE.name; $("fName").textContent=SITE.name; $("yr").textContent=new Date().getFullYear();
+$("hTitle").textContent=SITE.title; $("hHead").innerHTML=SITE.headline; $("hIntro").textContent=SITE.intro;
+$("chips").innerHTML=SITE.chips.map(c=>`<span class="chip">${c}</span>`).join("");
+$("aboutText").innerHTML=SITE.about.map(p=>`<p>${p}</p>`).join("");
+$("honest").textContent=SITE.honest;
+$("skillGrid").innerHTML=SKILLS.map(s=>`<div class="card reveal"><h3>${s.t}</h3><ul>${s.l.map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
+$("toolGrid").innerHTML=TOOLS.map(t=>`<div class="tool reveal"><b>${t[0]}</b><div>${t[1]}<span>${t[2]}</span></div></div>`).join("");
+$("certGrid").innerHTML=CERTS.map(c=>`<div class="card reveal"><h3 style="font-size:19px">${c.t}</h3><p style="color:var(--muted);margin:8px 0 0;font-size:14px">${c.s}</p>${c.link?`<p style="margin:10px 0 0"><a href="${c.link}" style="color:var(--ink)">View certificate</a></p>`:""}</div>`).join("");
+$("projGrid").innerHTML=PROJECTS.map((p,i)=>`<button class="card proj reveal" data-i="${i}"><span class="n">0${i+1}</span><span class="tag">Self-Initiated · Simulated</span><h3>${p.n}</h3><p><b>${p.biz}</b></p><p>${p.sum}</p><span class="more">Read case study →</span></button>`).join("");
+const dlg=$("dlg");
+$("projGrid").addEventListener("click",e=>{const b=e.target.closest(".proj");if(!b)return;const p=PROJECTS[b.dataset.i];
+ $("dT").textContent=p.n;
+ $("dB").innerHTML=`<div class="note" style="margin-top:18px">Simulated project on a fictional business: ${p.biz}. No real results are claimed.</div>`+F.map((f,k)=>`<h4>${f}</h4><p>${p.d[k]}</p>`).join("");
+ dlg.showModal();dlg.scrollTop=0});
+$("dX").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+const set=(id,href,txt,show)=>{const a=$(id);if(!show){a.style.display="none";return}a.href=href;if(txt)a.textContent=txt};
+const mail=SITE.email.replace(/[\[\]]/g,""),li=SITE.linkedin.replace(/[\[\]]/g,""),ph=SITE.phone.replace(/[\[\]\s]/g,"");
+set("cEmail","https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(mail),"",!!SITE.email);set("cLi",li,"",!!SITE.linkedin);
+$("tEmail").textContent=mail;$("tPh").textContent=SITE.phone;
+$("cpBtn").onclick=async()=>{const b=$("cpBtn");try{await navigator.clipboard.writeText(mail);b.textContent="Copied"}catch(e){const r=document.createRange();r.selectNode($("tEmail"));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent="Selected, press Copy"}setTimeout(()=>b.textContent="Copy",2000)};
+try{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))}catch(e){document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"))}
+</script>
+</body>
+</html>
